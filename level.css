@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+#progress-container {
+    background: #eef2f3;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.progress-bar {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+#progress-fill {
+    background: #4caf50;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.activity-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    transition: background 0.2s;
+}
+
+.activity-item.completed {
+    background-color: #f9fff9;
+}
+
+.activity-item.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: white;
+    transition: background 0.3s;
+}
+
+button.done {
+    background-color: #6c757d;
+}
